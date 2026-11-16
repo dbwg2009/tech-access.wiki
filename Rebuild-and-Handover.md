@@ -1,6 +1,6 @@
 # 8. Rebuild and handover
 
-[← Troubleshooting](Troubleshooting) · [Home](Home)
+[← Troubleshooting](Troubleshooting) · [Home](Home) · Next: [The desk panel →](Desk-Panel)
 
 ## Rebuild from nothing
 

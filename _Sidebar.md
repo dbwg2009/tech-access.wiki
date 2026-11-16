@@ -8,6 +8,7 @@
 6. [Day to day](Day-to-Day)
 7. [Troubleshooting](Troubleshooting)
 8. [Rebuild and handover](Rebuild-and-Handover)
+9. [The desk panel](Desk-Panel)
 
 ---
 
