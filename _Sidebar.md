@@ -9,7 +9,9 @@
 7. [Troubleshooting](Troubleshooting)
 8. [Rebuild and handover](Rebuild-and-Handover)
 9. [The desk panel](Desk-Panel)
+10. [Lock boxes](Lock-Boxes)
+11. [Bench test](Bench-Test)
 
 ---
 
-[Brief](https://github.com/dbwg2009/tech-access/blob/main/docs/brief.md) · [Decisions](https://github.com/dbwg2009/tech-access/blob/main/docs/decisions.md) · [Data model](https://github.com/dbwg2009/tech-access/blob/main/docs/data-model.md) · [Workbook format](https://github.com/dbwg2009/tech-access/blob/main/docs/workbook-format.md)
+[Brief](https://github.com/dbwg2009/tech-access/blob/main/docs/brief.md) · [Decisions](https://github.com/dbwg2009/tech-access/blob/main/docs/decisions.md) · [Data model](https://github.com/dbwg2009/tech-access/blob/main/docs/data-model.md) · [Workbook format](https://github.com/dbwg2009/tech-access/blob/main/docs/workbook-format.md) · [MQTT](https://github.com/dbwg2009/tech-access/blob/main/docs/mqtt.md)
